@@ -1,0 +1,19 @@
+This is a dummy OST file for testing the email viewer application.
+
+In demo mode, the application will generate realistic sample email data
+regardless of the actual file content.
+
+When you upload this file, the backend will:
+1. Accept the upload
+2. Generate 50 sample emails with realistic data
+3. Allow you to test all features:
+   - Date range filtering
+   - Search by subject/sender
+   - Pagination
+   - Responsive UI
+
+This demonstrates the full functionality of the application without
+requiring an actual Microsoft Outlook OST file.
+
+For production use with real OST files, you would need to install
+the pypff library with proper build tools.

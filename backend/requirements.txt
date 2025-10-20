@@ -1,0 +1,5 @@
+Flask==3.0.0
+Flask-CORS==4.0.0
+Werkzeug==3.0.1
+# pypff is challenging to install on Windows
+# We'll use libpff-python or provide an alternative parser
